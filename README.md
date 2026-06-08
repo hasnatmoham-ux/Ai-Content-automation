@@ -34,9 +34,39 @@ A production-minded SaaS dashboard for founder-led and agency content teams — 
 
 ---
 
+## 📸 Screenshots
+
+> 🎥 Prefer a walkthrough? **[Watch the live demo on Loom →](https://www.loom.com/share/15785c3b31ff4cb8a1efe4ce2c239885)**
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="src/pics/Screenshot%202026-06-08%20234227.png" alt="ContentAI Dashboard — KPIs, content queue, and AI recommendations" width="100%"/>
+      <br/><sub><b>Dashboard</b> — KPI cards, today's content queue, and AI recommendations</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="src/pics/Screenshot%202026-06-08%20234242.png" alt="AI Writer studio — generation controls and scored output" width="100%"/>
+      <br/><sub><b>AI Writer</b> — generation controls with a live editor and quality scores</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="src/pics/Screenshot%202026-06-08%20234303.png" alt="Content Library — central content table with repurpose action" width="100%"/>
+      <br/><sub><b>Content Library</b> — central content store with a repurpose action</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="src/pics/Screenshot%202026-06-08%20234322.png" alt="Analytics — KPI cards and engagement charts" width="100%"/>
+      <br/><sub><b>Analytics</b> — KPI cards with engagement-over-time and engagement-rate charts</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 📖 Table of Contents
 
 - [Overview](#-overview)
+- [Screenshots](#-screenshots)
 - [Features](#-features)
 - [Architecture](#-architecture)
 - [Technology Stack](#-technology-stack)
